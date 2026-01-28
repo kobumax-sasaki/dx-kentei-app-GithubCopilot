@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
+import { QuizState, QuizResult, UserStats } from '../types';
 
 const STORAGE_PREFIX = 'dx-cert-app';
 
@@ -38,15 +39,15 @@ export function useStorage<T>(key: string, initialValue: T) {
 }
 
 export function useQuizSession() {
-  return useStorage('current-quiz', null);
+  return useStorage<QuizState | null>('current-quiz', null);
 }
 
 export function useQuizHistory() {
-  return useStorage('quiz-history', []);
+  return useStorage<QuizResult[]>('quiz-history', []);
 }
 
 export function useUserStats() {
-  return useStorage('user-stats', {
+  return useStorage<UserStats>('user-stats', {
     totalAttempts: 0,
     lastScore: 0,
     averageScore: 0,
@@ -55,5 +56,5 @@ export function useUserStats() {
 }
 
 export function useSyllabusCustomization() {
-  return useStorage('syllabus-custom', {});
+  return useStorage<Record<string, string>>('syllabus-custom', {});
 }

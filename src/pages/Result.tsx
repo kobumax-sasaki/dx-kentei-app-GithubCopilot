@@ -1,4 +1,4 @@
-import { useLocation, useNavigate, Link } from 'react-router-dom';
+import { useLocation, Link } from 'react-router-dom';
 import { Trophy, TrendUp, Check, X, ArrowLeft, BookOpen } from '@phosphor-icons/react';
 import { QuizResult, Question } from '../types';
 import { useState } from 'react';
@@ -6,7 +6,6 @@ import questionsData from '../data/questions.json';
 
 export default function Result() {
   const location = useLocation();
-  const navigate = useNavigate();
   const result = location.state?.result as QuizResult | undefined;
   const [selectedQuestion, setSelectedQuestion] = useState<number | null>(null);
 

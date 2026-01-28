@@ -12,7 +12,6 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { X, Check, Clock, List, ArrowLeft, ArrowRight, Pause } from '@phosphor-icons/react';
 import { useQuiz, formatTime } from '../hooks/useQuiz';
 import { useQuizSession, useUserStats, useQuizHistory } from '../hooks/useStorage';
-import { QuizResult } from '../types';
 
 export default function Quiz() {
   // URLパラメータからモードを取得（practice/exam/resume）
@@ -22,7 +21,7 @@ export default function Quiz() {
   // LocalStorageからクイズセッション、統計、履歴を取得
   const [currentQuiz, setCurrentQuiz, clearCurrentQuiz] = useQuizSession();
   const [, setStats] = useUserStats();
-  const [history, setHistory] = useQuizHistory();
+  const [, setHistory] = useQuizHistory();
   
   // UI状態管理
   const [showMap, setShowMap] = useState(false); // 問題マップの表示/非表示
@@ -30,7 +29,7 @@ export default function Quiz() {
 
   // 'resume'の場合は保存されたモードを使用、それ以外は指定されたモード
   const actualMode = mode === 'resume' && currentQuiz ? currentQuiz.mode : (mode as 'practice' | 'exam');
-  const savedState = mode === 'resume' ? currentQuiz : undefined;
+  const savedState = mode === 'resume' && currentQuiz ? currentQuiz : undefined;
 
   // useQuizフックでクイズの状態とロジックを管理
   const {
