@@ -1,0 +1,314 @@
+[
+  {
+    "category": "社会・トレンド",
+    "macro": "社会イノベーション",
+    "micro": "人財・文化・健康",
+    "keywords": [
+      {
+        "id": "kw-001",
+        "keyword": "CDO（最高デジタル責任者）",
+        "description": {
+          "feature": "企業のデジタル戦略を統括する最高責任者。デジタル変革を推進する役割",
+          "background": "DX推進の重要性が高まる中、経営層にデジタル専門家が必要に",
+          "current": "多くの大企業でCDOポストが設置され、DX戦略を主導",
+          "future": "全社的なデジタル変革のキーパーソンとしてさらに重要性が増す"
+        }
+      },
+      {
+        "id": "kw-002",
+        "keyword": "再生医療",
+        "description": {
+          "feature": "失われた組織や臓器の機能を再生させる医療技術",
+          "background": "iPS細胞の発見により実用化が進展",
+          "current": "臨床試験が進み、一部で保険適用も開始",
+          "future": "難病治療の革新的手段として期待"
+        }
+      },
+      {
+        "id": "kw-003",
+        "keyword": "抗体治療",
+        "description": {
+          "feature": "特定の抗原に結合する抗体を用いた治療法",
+          "background": "がん治療や自己免疫疾患の治療に活用",
+          "current": "バイオ医薬品として広く使用",
+          "future": "個別化医療の中核技術として発展"
+        }
+      },
+      {
+        "id": "kw-004",
+        "keyword": "ゲノム医療",
+        "description": {
+          "feature": "個人のゲノム情報を医療に活用する手法",
+          "background": "ヒトゲノム計画の完了により実用化",
+          "current": "がんの個別化治療などで実践",
+          "future": "予防医療の中心的役割を担う"
+        }
+      },
+      {
+        "id": "kw-005",
+        "keyword": "GAFAM",
+        "description": {
+          "feature": "Google、Apple、Facebook(Meta)、Amazon、Microsoftの5大IT企業",
+          "background": "デジタル経済を牽引する巨大プラットフォーマー",
+          "current": "世界の時価総額上位を占め、社会インフラ化",
+          "future": "規制強化の動きがある一方、影響力は継続"
+        }
+      },
+      {
+        "id": "kw-006",
+        "keyword": "ビットコイン",
+        "description": {
+          "feature": "最初の分散型暗号資産（仮想通貨）",
+          "background": "2008年にサトシ・ナカモトが提唱",
+          "current": "デジタルゴールドとして投資対象に",
+          "future": "決済手段としての普及が課題"
+        }
+      },
+      {
+        "id": "kw-007",
+        "keyword": "MaaS",
+        "description": {
+          "feature": "Mobility as a Service。複数の交通手段を統合したサービス",
+          "background": "都市部の交通課題解決のために提唱",
+          "current": "アプリ一つで予約・決済が可能に",
+          "future": "自動運転と統合した次世代移動サービス"
+        }
+      },
+      {
+        "id": "kw-008",
+        "keyword": "SDGs",
+        "description": {
+          "feature": "持続可能な開発目標。2030年までの国際目標",
+          "background": "2015年に国連サミットで採択",
+          "current": "企業の経営戦略に組み込まれる",
+          "future": "ESG投資の基準として重要性増大"
+        }
+      },
+      {
+        "id": "kw-009",
+        "keyword": "スマートシティ",
+        "description": {
+          "feature": "ICT技術を活用した効率的で持続可能な都市",
+          "background": "都市化に伴う課題解決のため提唱",
+          "current": "IoT、AI、ビッグデータで都市を最適化",
+          "future": "Society 5.0実現の具体的な姿"
+        }
+      }
+    ]
+  },
+  {
+    "category": "ビジネス",
+    "macro": "ビジネスイノベーション",
+    "micro": "業務プロセス・製品サービス",
+    "keywords": [
+      {
+        "id": "kw-010",
+        "keyword": "デジタルツイン",
+        "description": {
+          "feature": "現実世界の物理的な対象をデジタル空間に再現する技術",
+          "background": "製造業でのシミュレーションから発展",
+          "current": "工場、建物、都市のデジタルモデルで活用",
+          "future": "メタバースと統合した新しい価値創造"
+        }
+      },
+      {
+        "id": "kw-011",
+        "keyword": "エコシステム型ビジネス",
+        "description": {
+          "feature": "複数の企業が連携して価値を創出するビジネスモデル",
+          "background": "プラットフォーム経済の台頭により注目",
+          "current": "GAFAMなどがエコシステムを構築",
+          "future": "業界を超えた協業が加速"
+        }
+      },
+      {
+        "id": "kw-012",
+        "keyword": "リーンスタートアップ",
+        "description": {
+          "feature": "MVP（最小限の製品）で素早く検証を繰り返す手法",
+          "background": "エリック・リースが提唱した起業手法",
+          "current": "スタートアップの標準的手法に",
+          "future": "大企業の新規事業でも採用拡大"
+        }
+      },
+      {
+        "id": "kw-013",
+        "keyword": "AI社会原則",
+        "description": {
+          "feature": "AIの開発・利用における倫理的ガイドライン",
+          "background": "日本政府が2019年に策定",
+          "current": "企業のAI活用ポリシーの基礎に",
+          "future": "国際標準化の動き"
+        }
+      },
+      {
+        "id": "kw-014",
+        "keyword": "マルチエクスペリエンス",
+        "description": {
+          "feature": "複数のデバイスやタッチポイントで一貫した体験を提供",
+          "background": "ユーザー体験の多様化に対応",
+          "current": "Web、アプリ、音声、ARを統合",
+          "future": "メタバースで新次元の体験"
+        }
+      },
+      {
+        "id": "kw-015",
+        "keyword": "シェアリングエコノミー",
+        "description": {
+          "feature": "個人が所有する遊休資産を共有・活用する経済モデル",
+          "background": "インターネットの普及で実現",
+          "current": "Uber、Airbnbなどが代表例",
+          "future": "環境問題解決の一助として拡大"
+        }
+      },
+      {
+        "id": "kw-016",
+        "keyword": "サブスク（定額化）",
+        "description": {
+          "feature": "月額・年額定額で商品・サービスを利用するビジネスモデル",
+          "background": "顧客との継続的関係構築が重視される中で普及",
+          "current": "音楽、動画、ソフトウェアなど幅広い分野で展開",
+          "future": "あらゆる商品・サービスがサブスク化"
+        }
+      },
+      {
+        "id": "kw-017",
+        "keyword": "D2C",
+        "description": {
+          "feature": "Direct to Consumer。メーカーが消費者に直接販売",
+          "background": "EC技術の発展により実現",
+          "current": "中間マージンを削減し顧客データを直接取得",
+          "future": "伝統的な流通構造が変革"
+        }
+      },
+      {
+        "id": "kw-018",
+        "keyword": "UI/UX",
+        "description": {
+          "feature": "ユーザーインターフェース/ユーザーエクスペリエンス",
+          "background": "デジタルサービスの差別化要因として重視",
+          "current": "直感的で快適な操作性が競争力に",
+          "future": "AI活用でパーソナライズ化が進展"
+        }
+      }
+    ]
+  },
+  {
+    "category": "テクノロジー",
+    "macro": "クラウド技術",
+    "micro": "サービスモデル",
+    "keywords": [
+      {
+        "id": "cloud-001",
+        "keyword": "クラウドコンピューティング",
+        "description": {
+          "feature": "インターネット経由でコンピューティングリソースを提供するサービス",
+          "background": "2006年にAmazon Web Services（AWS）が先駆けとなって普及",
+          "current": "IaaS、PaaS、SaaSの3つの主要サービスモデルが確立",
+          "future": "マルチクラウド、ハイブリッドクラウドの活用が主流に"
+        }
+      },
+      {
+        "id": "cloud-002",
+        "keyword": "PaaS",
+        "description": {
+          "feature": "Platform as a Service。アプリケーション開発・実行環境を提供",
+          "background": "開発者がインフラ管理から解放され、開発に集中できる環境",
+          "current": "Google App Engine、Microsoft Azure、Herokuなどが代表例",
+          "future": "サーバーレス技術との統合が進む"
+        }
+      }
+    ]
+  },
+  {
+    "category": "テクノロジー",
+    "macro": "開発手法",
+    "micro": "アジャイル",
+    "keywords": [
+      {
+        "id": "dev-001",
+        "keyword": "アジャイル開発",
+        "description": {
+          "feature": "短期間の開発サイクルを繰り返し、変化に柔軟に対応する開発手法",
+          "background": "2001年にアジャイルソフトウェア開発宣言が発表された",
+          "current": "スクラム、カンバン、XPなどの具体的手法が実践されている",
+          "future": "DevOpsとの統合により、さらなる開発速度向上が期待される"
+        }
+      },
+      {
+        "id": "dev-002",
+        "keyword": "スクラム",
+        "description": {
+          "feature": "アジャイル開発の代表的なフレームワーク。スプリント単位で開発を進める",
+          "background": "1990年代に野中郁次郎らの論文から着想を得て体系化",
+          "current": "プロダクトオーナー、スクラムマスター、開発チームの役割分担が明確",
+          "future": "リモートワーク環境でのスクラム実践が課題"
+        }
+      }
+    ]
+  },
+  {
+    "category": "テクノロジー",
+    "macro": "AI・機械学習",
+    "micro": "学習手法",
+    "keywords": [
+      {
+        "id": "ai-001",
+        "keyword": "AI",
+        "description": {
+          "feature": "人工知能。人間の知的活動をコンピュータで実現する技術",
+          "background": "1956年のダートマス会議で「Artificial Intelligence」という用語が誕生",
+          "current": "第3次AIブームで深層学習が実用化。画像認識、自然言語処理で実績",
+          "future": "汎用人工知能（AGI）の実現に向けた研究が進行中"
+        }
+      },
+      {
+        "id": "ai-002",
+        "keyword": "機械学習",
+        "description": {
+          "feature": "データからパターンを学習し、予測や分類を行うAI技術",
+          "background": "統計学とコンピュータサイエンスの融合から発展",
+          "current": "教師あり学習、教師なし学習、強化学習の3つが主要分野",
+          "future": "説明可能なAI（XAI）の重要性が高まる"
+        }
+      },
+      {
+        "id": "ai-003",
+        "keyword": "教師あり学習",
+        "description": {
+          "feature": "正解ラベル付きデータから予測モデルを構築する学習方法",
+          "background": "最も基本的で実用化が進んでいる機械学習手法",
+          "current": "分類問題（画像認識、スパムフィルタ）と回帰問題（価格予測）で活用",
+          "future": "半教師あり学習など、ラベルデータの削減手法が発展"
+        }
+      }
+    ]
+  },
+  {
+    "category": "ビジネス",
+    "macro": "デジタル社会",
+    "micro": "社会変革",
+    "keywords": [
+      {
+        "id": "society-001",
+        "keyword": "Society 5.0",
+        "description": {
+          "feature": "サイバー空間とフィジカル空間を高度に融合させた人間中心の社会",
+          "background": "日本政府が第5期科学技術基本計画（2016年）で提唱",
+          "current": "狩猟社会、農耕社会、工業社会、情報社会に続く新たな社会",
+          "future": "IoT、AI、ビッグデータで社会課題を解決する未来社会"
+        }
+      },
+      {
+        "id": "society-002",
+        "keyword": "サイバーフィジカルシステム",
+        "description": {
+          "feature": "現実世界（フィジカル空間）のデータをサイバー空間で分析し、フィードバックするシステム",
+          "background": "Industry 4.0やIoTの基盤技術として注目",
+          "current": "スマート工場、スマートシティで実装が進む",
+          "future": "デジタルツインの普及で更なる高度化が期待"
+        }
+      }
+    ]
+  }
+]
